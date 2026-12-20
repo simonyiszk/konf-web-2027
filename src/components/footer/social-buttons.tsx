@@ -1,29 +1,38 @@
 import Link from "next/link";
-import { FaEnvelope, FaFacebook, FaInstagram } from "react-icons/fa";
+import { FaRegEnvelope, FaInstagram, FaFacebookF } from "react-icons/fa";
 
 export function SocialButtons() {
   return (
-    <div className="flex justify-center md:justify-start gap-12 md:gap-16 text-[40px]">
+    <div className="flex items-center justify-start gap-5 sm:gap-6">
       <Link
         href="mailto:konferencia@simonyi.bme.hu"
-        className="brand-link"
-        target="blank"
+        aria-label="E-mail küldése"
+        className="flex h-12 w-12 items-center justify-center text-[32px] text-[#243031] transition-transform duration-150 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C3E3E1] focus-visible:rounded-sm"
+        style={{ filter: "url(#konf-social-outline)" }}
+        target="_blank"
+        rel="noopener noreferrer"
       >
-        <FaEnvelope />
+        <FaRegEnvelope />
       </Link>
       <Link
         href="https://www.instagram.com/simonyikonf"
-        className="brand-link"
-        target="blank"
+        aria-label="Instagram"
+        className="flex h-12 w-12 items-center justify-center text-[32px] text-[#243031] transition-transform duration-150 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C3E3E1] focus-visible:rounded-sm"
+        style={{ filter: "url(#konf-social-outline)" }}
+        target="_blank"
+        rel="noopener noreferrer"
       >
         <FaInstagram />
       </Link>
       <Link
         href="https://www.facebook.com/events/1148183997211576"
-        className="brand-link"
-        target="blank"
+        aria-label="Facebook"
+        className="flex h-12 w-12 items-center justify-center text-[30px] text-[#243031] transition-transform duration-150 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C3E3E1] focus-visible:rounded-sm"
+        style={{ filter: "url(#konf-social-outline)" }}
+        target="_blank"
+        rel="noopener noreferrer"
       >
-        <FaFacebook />
+        <FaFacebookF />
       </Link>
     </div>
   );

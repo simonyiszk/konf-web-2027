@@ -55,6 +55,11 @@ export function getIndexData(): IndexPageData {
           imageUrls: ["https://xxiii.konferencia.simonyi.bme.hu/img/public/251_1M1IRHO9IXTQ6.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/252_128A8W50FY4U8.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/253_2249X43089ZR.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/254_1294TWN81Z7TV.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/255_I08CPF3EWZ5L.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/256_RDQ4NM2F5KKK.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/257_1AECRSBCY9YA2.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/258_GSD5ZV8P7TT0.jpg"]
         },
         {
+          title: "XXIII. Simonyi Konferencia",
+          priority: 2026,
+          imageUrls: ["/img/public/260_I28.jpg","/img/public/261_I282.jpg","/img/public/262_I25.jpg",],
+        },
+        {
           title: "XI. Simonyi Konferencia",
           priority: 2014,
           imageUrls: ["https://xxiii.konferencia.simonyi.bme.hu/img/public/142_1GM10PHHD4Y41.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/140_171UD5WML53RD.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/143_1RO7AL24ASMZT.jpg", "https://xxiii.konferencia.simonyi.bme.hu/img/public/144_18XDYL7LFUHF6.jpg"]
@@ -190,74 +195,74 @@ export function getIndexData(): IndexPageData {
     },
     organisers: [
       {
-        name: "Szabó Benedek",
-        rank: "Webfelelős",
-        emailAddress: "szabo.benedek2@simonyi.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/BENI_17VWP4L0JCM0R.png",
+        name: "Sali Nóra",
+        rank: "Főrendező",
+        emailAddress: "sali.nora@simonyi.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/nori.png",
+        priority: 0
+      },
+      {
+        name: "Nyitrai Gergely Olivér",
+        rank: "Szakkollégium elnöke",
+        emailAddress: "nyitrai.gergely.oliver@simonyi.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/geroli.png",
+        priority: 1
+      },
+      {
+        name: "Krajczár Dávid",
+        rank: "Arculati felelős",
+        emailAddress: "krajczar.david@simonyi.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/david.png",
+        priority: 2
+      },
+      {
+        name: "Dobos Balázs Árpád",
+        rank: "Expo felelős",
+        emailAddress: "dobos.balazs.arpad@simonyi.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/balazs.png",
         priority: 3
       },
       {
-        name: "Harsányi Levente",
-        rank: "Arculati felelős",
-        emailAddress: "harsanyi.levente@simonyi.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/LEVI_181TF9UXWXUAW.png",
-        priority: 1
-      },
-      {
-        name: "Csányi Balázs",
-        rank: "Főrendező",
-        emailAddress: "csanyi.balazs@simonyi.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/CSEBI_1QOOQY6K5KW9A.png",
-        priority: 0
-      },
-      {
-        name: "Bihari Bence",
-        rank: "Expo felelős",
-        emailAddress: "bihari.bence@simonyi.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/BENCE_II2A5D8S8IFZ.png",
-        priority: 1
-      },
-      {
-        name: "Sali Nóra",
+        name: "Magyar Gábor Balázs",
         rank: "Előadás felelős",
-        emailAddress: "sali.nora@simonyi.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/NORI_BCNVOIO37CXH.png",
-        priority: 1
+        emailAddress: "magyar.gabor@simonyi.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/gaben.png",
+        priority: 4
       },
       {
-        name: "Sinkó Dániel",
+        name: "Czeglédi Krisztián",
         rank: "Gazdasági felelős",
-        emailAddress: "sinko.daniel@simonyi.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/DANI_KNZSA7ILC2H5.png",
-        priority: 1
+        emailAddress: "czegledi.krisztian@simonyi.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/krisz.png",
+        priority: 5
       },
       {
-        name: "Domján Zorka",
+        name: "Kis Luca",
         rank: "PR- és sajtófelelős",
-        emailAddress: "domjan.zorka@simonyi.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/ZORKA_1FGH8WA3YMAMZ.png",
-        priority: 1
+        emailAddress: "kis.luca.kata@simonyi.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/luca.png",
+        priority: 6
       },
       {
-        name: "Vaska Barnabás",
+        name: "Nagy Sebestyén",
         rank: "Vezető vállalati kapcsolattartó",
-        emailAddress: "vaska.barnabas@svk.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/BARNI_EIIAM597NHG7.png",
-        priority: 1
+        emailAddress: "nagy.sebestyen@svk.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/sebestyen.png",
+        priority: 7
       },
       {
-        name: "Németh Marcell",
-        rank: "Szakkollégium elnöke",
-        emailAddress: "nemeth.marcell@simonyi.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/MARCI_15OQCR8I06LMV.png",
-        priority: 0
-      },
-      {
-        name: "Dombora Melinda",
+        name: "Péntek Endre",
         rank: "Helyszínfelelős",
-        emailAddress: "dombora.melinda@simonyi.bme.hu",
-        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/MELCSI_I0OB72Q3EJC5.png",
-        priority: 2
+        emailAddress: "pentek.endre@simonyi.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/endre.png",
+        priority: 8
+      },
+      {
+        name: "Sajbán Anna",
+        rank: "Webfelelős",
+        emailAddress: "sajban.anna@simonyi.bme.hu",
+        pictureUrl: "https://xxiii.konferencia.simonyi.bme.hu/img/public/panny.png",
+        priority: 9
       }
     ],
     featuredPresentations: {

@@ -1,0 +1,48 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 370">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #bac9c2;
+      }
+
+      .cls-2 {
+        fill: #eda395;
+      }
+
+      .cls-3 {
+        fill: #bb736e;
+      }
+
+      .cls-4 {
+        fill: #894247;
+      }
+
+      .cls-5 {
+        fill: #485e4c;
+      }
+
+      .cls-6 {
+        fill: #65786a;
+      }
+    </style>
+  </defs>
+  <rect class="cls-3" x="180" y="60" width="60" height="30" transform="translate(420 150) rotate(-180)"/>
+  <rect class="cls-4" x="0" y="60" width="60" height="30"/>
+  <polygon class="cls-3" points="60 60 60 90 120 60 120 30 60 60"/>
+  <polygon class="cls-4" points="120 30 120 60 180 90 180 60 120 30"/>
+  <polygon class="cls-2" points="180 30 120 0 60 30 0 60 60 60 120 30 180 60 240 60 180 30"/>
+  <rect class="cls-6" y="130" width="240" height="20"/>
+  <rect class="cls-1" y="100" width="240" height="30"/>
+  <rect class="cls-4" x="0" y="340" width="60" height="30"/>
+  <polygon class="cls-1" points="180 310 150 325 180 340 240 340 180 310"/>
+  <polygon class="cls-5" points="150 325 120 340 180 370 180 340 150 325"/>
+  <polygon class="cls-5" points="0 250 0 280 60 310 90 295 0 250"/>
+  <polygon class="cls-3" points="60 340 60 370 240 280 240 250 60 340"/>
+  <polygon class="cls-4" points="150 235 120 250 150 265 180 250 150 235"/>
+  <polygon class="cls-2" points="180 220 150 235 180 250 120 280 0 340 60 340 240 250 180 220"/>
+  <polygon class="cls-2" points="60 160 0 160 60 190 90 205 120 190 60 160"/>
+  <polygon class="cls-4" points="60 190 0 160 0 190 60 220 90 205 60 190"/>
+  <polygon class="cls-6" points="180 190 120 220 60 250 90 265 120 250 180 220 240 190 240 160 180 190"/>
+  <polygon class="cls-1" points="180 160 0 250 90 295 120 280 60 250 240 160 180 160"/>
+  <rect class="cls-6" x="180" y="340" width="60" height="30"/>
+</svg>

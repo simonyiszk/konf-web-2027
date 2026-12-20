@@ -9,27 +9,25 @@ export default function Contact() {
   if (!data) {
     redirect("/error");
   }
-  const sortedOrganizers = data.organisers.sort(
+  const sortedOrganizers = [...data.organisers].sort(
     (a, b) => a.priority - b.priority
   );
 
-  /*const org = {
-    main: sortedOrganizers.filter((o) => o.priority === 0),
-    other: sortedOrganizers.filter((o) => o.priority !== 0),
-  };*/
-
   return (
-    <div className="bg-[#eed7b1] min-h-screen">
-      <div className="flex flex-col px-4 sm:px-6 xl:px-0 overflow-hidden container mx-auto text-background items-center">
-        <h1 className="mb-16 mt-8 text-4xl sm:text-6xl">Kapcsolat</h1>
+    <div className="relative min-h-screen w-full overflow-hidden bg-[#C3E3E1] -mt-[112px] pt-[124px] md:-mt-[116px] md:pt-[140px]">
+      {/* Grid pattern overlay fading out downwards */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-[url('/img/grid-pattern.png')] bg-repeat bg-[length:520px_auto] md:bg-[length:960px_auto] opacity-90 [mask-image:linear-gradient(to_bottom,black_0%,transparent_100%)]"
+      />
 
-        <div className="flex flex-col gap-24 w-full pb-10">
-          {/*<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-            {org.main.map((organiser) => (
-              <OrganiserTile key={organiser.emailAddress} {...organiser} />
-            ))}
-          </div>*/}
-          <div className="flex flex-col md:grid md:grid-cols-2 gap-6">
+      <div className="relative z-10 flex flex-col px-4 sm:px-6 xl:px-0 container mx-auto text-[#243031] items-center">
+        <h1 className="mb-12 sm:mb-16 mt-6 font-redaction20 italic text-5xl sm:text-6xl font-normal text-[#243031]">
+          Kapcsolat
+        </h1>
+
+        <div className="flex flex-col w-full pb-16">
+          <div className="flex flex-col md:grid md:grid-cols-2 gap-6 sm:gap-10">
             {sortedOrganizers.map((organiser) => (
               <OrganiserTile key={organiser.emailAddress} {...organiser} />
             ))}
