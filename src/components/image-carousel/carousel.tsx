@@ -1,20 +1,13 @@
 import React, { CSSProperties } from "react";
-import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 import { useSnapCarousel } from "react-snap-carousel";
 
 const styles = {
-  root: {},
-  scroll: {
-    scrollSnapType: "x mandatory",
-  },
   item: {
     flexShrink: 0,
   },
   itemSnapPoint: {
-    scrollSnapAlign: "start",
+    scrollSnapAlign: "center",
   },
-  nextPrevButton: {},
-  nextPrevButtonDisabled: { opacity: 0.3 },
 } satisfies Record<string, CSSProperties>;
 
 interface CarouselProps<T> {
@@ -31,26 +24,12 @@ interface CarouselRenderItemProps<T> {
 }
 
 export const Carousel = <T,>({ items, renderItem }: CarouselProps<T>) => {
-  const { scrollRef, pages, activePageIndex, prev, next, snapPointIndexes } =
-    useSnapCarousel();
+  const { scrollRef, snapPointIndexes } = useSnapCarousel();
+
   return (
-    <div>
-      <div className="flex justify-center items-center gap-4 mb-4" aria-hidden>
-        <FaArrowLeft
-          className={`${
-            activePageIndex === 0 ? "opacity-30" : ""
-          } cursor-pointer text-3xl select-none`}
-          onClick={() => prev()}
-        />
-        <FaArrowRight
-          className={`${
-            activePageIndex === pages.length - 1 ? "opacity-30" : ""
-          } cursor-pointer text-3xl select-none`}
-          onClick={() => next()}
-        />
-      </div>
+    <div className="w-full">
       <ul
-        className="relative w-[300px] sm:w-[616px] mdx:w-[932px] lg:w-auto md:mx-auto flex gap-4 overflow-hidden snap-x"
+        className="flex w-full gap-3 md:gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth px-4 md:px-2 py-4 pb-6 [scrollbar-width:thin] [scrollbar-color:#C3E3E1_transparent]"
         ref={scrollRef}
       >
         {items.map((item, i) =>
@@ -67,11 +46,17 @@ export const Carousel = <T,>({ items, renderItem }: CarouselProps<T>) => {
 
 interface CarouselItemProps {
   readonly isSnapPoint: boolean;
+  readonly className?: string;
   readonly children?: React.ReactNode;
 }
 
-export const CarouselItem = ({ isSnapPoint, children }: CarouselItemProps) => (
+export const CarouselItem = ({
+  isSnapPoint,
+  className = "",
+  children,
+}: CarouselItemProps) => (
   <li
+    className={className}
     style={{
       ...styles.item,
       ...(isSnapPoint ? styles.itemSnapPoint : {}),
